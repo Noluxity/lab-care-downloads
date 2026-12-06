@@ -10,6 +10,9 @@ On that page, under **Assets**, click the file `Noluxity-Lab-Care-Setup-….exe`
 
 Needs Windows 10 or 11 (64-bit).
 
+The **"Source code"** links on that page are added by GitHub automatically. They contain only
+this page, not the app; you do not need them.
+
 ## Install
 
 1. Open the downloaded file.
