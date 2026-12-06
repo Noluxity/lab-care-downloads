@@ -17,9 +17,9 @@ Needs Windows 10 or 11 (64-bit).
    This happens because the installer is not code-signed yet. It is safe.
 3. Click **Next** until it finishes. A **Noluxity Lab Care** icon appears on the desktop.
 4. Open it. On the **main computer** (the one that keeps the lab's data), choose **Main computer**.
-   On other computers in the lab, choose **Connect to the main computer**.
+   On other computers in the lab, choose **Connect** (they find the main computer on the lab Wi-Fi).
 5. The app shows a **machine code** (`LC-XXXX-XXXX-XXXX`). Send it to Noluxity; you get a licence
-   file back. Click **Open licence file** and choose it.
+   file back. Click **Choose licence file (.lic)** and pick it.
 
 ## Updates
 
